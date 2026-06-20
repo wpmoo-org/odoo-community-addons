@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="frontend_layout" inherit_id="web.frontend_layout" name="Disable Ripple Frontend Hook">
+        <xpath expr="//div[@id='wrapwrap']" position="attributes">
+            <attribute
+                name="t-attf-class"
+                add="#{'o_website_disable_ripple' if request.env['ir.config_parameter'].sudo().get_param('website_disable_ripple.disable_website_ripple', 'True') in ('True', '1', 'true') else ''}"
+                separator=" "
+            />
+        </xpath>
+    </template>
+</odoo>

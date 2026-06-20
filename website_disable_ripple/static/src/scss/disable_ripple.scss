@@ -1,0 +1,9 @@
+.o_website_disable_ripple {
+    .o_ripple_item,
+    &.o_js_ripple_effect .o_ripple_item,
+    .o_js_ripple_effect .o_ripple_item {
+        display: none !important;
+        opacity: 0 !important;
+        animation: none !important;
+    }
+}

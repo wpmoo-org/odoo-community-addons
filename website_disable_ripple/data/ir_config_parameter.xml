@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="ir_config_parameter_disable_website_ripple" model="ir.config_parameter">
+        <field name="key">website_disable_ripple.disable_website_ripple</field>
+        <field name="value">True</field>
+    </record>
+</odoo>
