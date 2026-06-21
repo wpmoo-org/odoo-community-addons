@@ -1,4 +1,4 @@
-# Part of WPMoo Odoo Community Addons. See LICENSE file for full copyright and licensing details.
+# Part of Moo Community Addons. See LICENSE file for full copyright and licensing details.
 
 from pathlib import Path
 

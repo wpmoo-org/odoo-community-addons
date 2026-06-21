@@ -1,4 +1,4 @@
-# WPMoo Odoo Community Addons
+# Moo Community Addons
 
 Free and open-source utility addons for Odoo by WPMoo.
 
